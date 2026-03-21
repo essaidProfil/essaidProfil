@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 ## 💫 About Me:
-My name is Essaid Boukherchoufa, a web developer with 13+ years of experience passionate about bringing clients’ visions to life. I take pride in helping businesses grow and increase revenue through effective web solutions. Strong in backend development, I’m also comfortable working on the frontend. I enjoy debugging, solving technical challenges, and delivering real value to the teams and clients I collaborate with.
+My name is Essaid Boukherchoufa, a web developer passionate about bringing clients’ visions to life. I take pride in helping businesses grow and increase revenue through effective web solutions. Strong in backend development, I’m also comfortable working on the frontend. I enjoy debugging, solving technical challenges, and delivering real value to the teams and clients I collaborate with.
 
 
 ## 📊 GitHub Stats:
